@@ -1,0 +1,1 @@
+# claim-adjuster-license-registry
